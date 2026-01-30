@@ -1,0 +1,26 @@
+# Core Dependencies
+tensorflow>=2.13.0
+numpy>=1.24.0
+
+# Optional Dependencies
+matplotlib>=3.7.0    # For visualization
+requests>=2.31.0     # For downloading datasets
+
+# Development Dependencies (optional)
+jupyter>=1.0.0       # For notebook development
+pandas>=2.0.0        # For data analysis
+scikit-learn>=1.3.0  # For additional metrics
+
+# Installation Instructions:
+# 
+# Basic installation:
+#   pip install -r requirements.txt
+#
+# With GPU support:
+#   pip install tensorflow-gpu>=2.13.0
+#
+# For Mac M1/M2:
+#   pip install tensorflow-macos tensorflow-metal
+#
+# Minimal installation (just what's needed to run):
+#   pip install tensorflow numpy

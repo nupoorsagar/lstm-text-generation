@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# TensorFlow/Keras
+*.h5
+*.keras
+*.pkl
+
+# Training outputs
+*.json
+demo_text.txt
+sample_shakespeare.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
